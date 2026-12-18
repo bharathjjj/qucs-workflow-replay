@@ -1,0 +1,1 @@
+{"version":1,"parameters":{"resistance_ohms":1000,"capacitance_farads":1e-9,"voltage_volts":1},"analysis":{"type":"transient","step_seconds":1e-7,"stop_seconds":1e-5},"sweep":{"voltage_volts":[1,2]}}

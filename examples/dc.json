@@ -1,0 +1,1 @@
+{"version":1,"parameters":{"resistance_ohms":1000,"capacitance_farads":1e-9,"voltage_volts":1},"analysis":{"type":"dc","start_volts":0,"stop_volts":5,"step_volts":0.5}}
