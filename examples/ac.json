@@ -1,0 +1,1 @@
+{"version":1,"parameters":{"resistance_ohms":1000,"capacitance_farads":1e-9,"voltage_volts":1},"analysis":{"type":"ac","start_hz":100,"stop_hz":1000000,"points_per_decade":20},"sweep":{"resistance_ohms":[1000,2000],"capacitance_farads":[1e-9,2e-9],"voltage_volts":[1,2]}}
